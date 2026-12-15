@@ -1,7 +1,14 @@
 # Shared helpers for tools/scripts/*.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-if [ -f "$ROOT/.env" ]; then set -a; . "$ROOT/.env"; set +a; fi
+# Load .env without overriding variables already set (non-empty) in the shell.
+if [ -f "$ROOT/.env" ]; then
+  while IFS='=' read -r k v; do
+    [[ "$k" =~ ^[A-Z0-9_]+$ ]] || continue
+    v="${v%\"}"; v="${v#\"}"
+    [ -n "${!k:-}" ] || export "$k=$v"
+  done < "$ROOT/.env"
+fi
 say() { printf '\033[1;36m==>\033[0m %s\n' "$*"; }
 ok() { printf '  \033[32mOK\033[0m   %s\n' "$*"; }
 bad() { printf '  \033[31mMISS\033[0m %s\n' "$*"; }
