@@ -1,0 +1,28 @@
+# Dependencies and caches
+node_modules/
+.remotion/
+out/
+.DS_Store
+
+# Secrets
+.env
+
+# Large media stays on disk, not in git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.psd
+final-videos/*
+!final-videos/README.md
+projects/*/06-subtitles-and-transcripts/frames/
+
+# Local tool data (whisper models, builds)
+tools/models/
+tools/bin/
+tools/whisper.cpp/

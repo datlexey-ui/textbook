@@ -1,0 +1,27 @@
+{
+  "name": "video-studio",
+  "private": true,
+  "description": "Agent-driven video production studio: one isolated folder per video project.",
+  "workspaces": [
+    "projects/2*/04-edit-project"
+  ],
+  "scripts": {
+    "check": "bash tools/scripts/check-env.sh",
+    "setup": "bash tools/scripts/setup.sh",
+    "new": "bash tools/scripts/new-project.sh",
+    "smoke-test": "bash tools/scripts/smoke-test.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  }
+}
