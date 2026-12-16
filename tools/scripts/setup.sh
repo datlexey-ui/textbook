@@ -53,6 +53,25 @@ fi
 
 [ -f "$ROOT/.env" ] || { cp "$ROOT/.env.example" "$ROOT/.env"; ok "created .env from .env.example (add API keys later)"; }
 
+# macOS: Remotion's headless Chrome hangs when it runs from inside ~/Documents (seen on macOS arm64).
+# Keep one shared copy outside the repo and point .env at it. New projects then download nothing.
+set_env() { if grep -q "^$1=" "$ROOT/.env"; then sed -i.bak "s|^$1=.*|$1=$2|" "$ROOT/.env" && rm -f "$ROOT/.env.bak"; else echo "$1=$2" >> "$ROOT/.env"; fi; }
+if [ "$OS" = "Darwin" ]; then
+  cur=$(grep -E '^REMOTION_BROWSER_EXECUTABLE=' "$ROOT/.env" | cut -d= -f2- || true)
+  if [ -n "$cur" ] && [ -x "$cur" ]; then ok "shared headless Chrome: $cur"; else
+    say "Installing shared headless Chrome outside the repo"
+    SHARED="$HOME/Library/Caches/video-studio/chrome-headless-shell"
+    (cd "$ROOT" && npx remotion browser ensure >/dev/null)
+    bin=$(find "$ROOT/node_modules/.remotion" -type f -name chrome-headless-shell -perm -u+x 2>/dev/null | head -1)
+    [ -n "$bin" ] || die "could not find Remotion's chrome-headless-shell under node_modules/.remotion"
+    rel="${bin#$ROOT/node_modules/.remotion/}"
+    mkdir -p "$SHARED"; ditto "$ROOT/node_modules/.remotion" "$SHARED"
+    rm -rf "$ROOT/node_modules/.remotion"
+    set_env REMOTION_BROWSER_EXECUTABLE "$SHARED/$rel"
+    ok "REMOTION_BROWSER_EXECUTABLE=$SHARED/$rel (in .env)"
+  fi
+fi
+
 say "Checking environment"
 bash "$ROOT/tools/scripts/check-env.sh" || true
 say "Running smoke test (renders a 2 s test video)"

@@ -73,5 +73,6 @@ Or just tell the agent in chat: "New video about X, 2 minutes, vertical" — it 
 
 ## Troubleshooting
 
+- Render hangs with `delayRender() "Waiting for root component to load"` on macOS: headless Chrome fails when run from inside `~/Documents`. `setup.sh` installs one shared copy in `~/Library/Caches/video-studio/` and sets `REMOTION_BROWSER_EXECUTABLE` in `.env`. If a cleanup app empties Caches, re-run `setup.sh`.
 - Remotion cannot download its headless Chrome: set `REMOTION_BROWSER_EXECUTABLE` in `.env` to a local Chrome/Chromium.
 - `whisper-cli` missing on macOS: `brew install whisper-cpp`.
