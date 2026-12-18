@@ -24,7 +24,7 @@ Notes:
 ```bash
 ./setup.sh                 # one-time install (cloud)
 ./build_all.sh             # build → render → validate → slice every model
-python3 tools/validate.py part.stl --bed 220,220,250 --min-wall 0.8 --slice tools/printer.ini
+python3 tools/validate.py part.stl --bed 256,256,256 --min-wall 0.8 --slice profiles/bambu_x1c_p1s_a1.ini
 python3 tools/render.py part.stl part.png
 ```
 
