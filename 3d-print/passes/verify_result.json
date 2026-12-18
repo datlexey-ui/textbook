@@ -1,0 +1,1142 @@
+[
+ {
+  "name": "F_Arch_Boys_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 916.9,
+  "vol_cm3": {
+   "body": 35.14,
+   "white": 0.55
+  },
+  "mass_g_solid": 45.3
+ },
+ {
+  "name": "F_Arch_Boys_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 916.9,
+  "vol_cm3": {
+   "body": 60.54,
+   "white": 0.55,
+   "lid": 9.08
+  },
+  "mass_g_solid": 89.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   0.0,
+   -9.7,
+   6.4
+  ]
+ },
+ {
+  "name": "F_Arch_Girls_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 926.1,
+  "vol_cm3": {
+   "body": 35.13,
+   "white": 0.56
+  },
+  "mass_g_solid": 45.3
+ },
+ {
+  "name": "F_Arch_Girls_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 926.1,
+  "vol_cm3": {
+   "body": 60.54,
+   "white": 0.56,
+   "lid": 9.08
+  },
+  "mass_g_solid": 89.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   0.0,
+   -9.7,
+   6.4
+  ]
+ },
+ {
+  "name": "F_Arch_Hall_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1041.0,
+  "vol_cm3": {
+   "body": 35.06,
+   "white": 0.62
+  },
+  "mass_g_solid": 45.3,
+  "slice_front": {
+   "grams": 33.44,
+   "time": "3h 23m 57s"
+  }
+ },
+ {
+  "name": "F_Arch_Hall_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1041.0,
+  "vol_cm3": {
+   "body": 60.47,
+   "white": 0.62,
+   "lid": 9.08
+  },
+  "mass_g_solid": 89.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   0.0,
+   -9.7,
+   6.4
+  ],
+  "slice_front": {
+   "grams": 51.39,
+   "time": "4h 27m 50s"
+  },
+  "slice_lid": {
+   "grams": 9.05,
+   "time": "53m 12s"
+  }
+ },
+ {
+  "name": "F_Arch_Nurse_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1273.3,
+  "vol_cm3": {
+   "body": 34.92,
+   "white": 0.76
+  },
+  "mass_g_solid": 45.3
+ },
+ {
+  "name": "F_Arch_Nurse_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   124.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1273.3,
+  "vol_cm3": {
+   "body": 60.33,
+   "white": 0.76,
+   "lid": 9.08
+  },
+  "mass_g_solid": 89.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   0.0,
+   -9.7,
+   6.4
+  ]
+ },
+ {
+  "name": "G_Ticket_Boys_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 884.4,
+  "vol_cm3": {
+   "body": 39.32,
+   "white": 0.53
+  },
+  "mass_g_solid": 50.6
+ },
+ {
+  "name": "G_Ticket_Boys_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 963.5,
+  "vol_cm3": {
+   "body": 65.26,
+   "white": 0.53,
+   "lid": 9.59
+  },
+  "mass_g_solid": 95.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   3.6,
+   6.2
+  ]
+ },
+ {
+  "name": "G_Ticket_Girls_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 893.3,
+  "vol_cm3": {
+   "body": 39.31,
+   "white": 0.54
+  },
+  "mass_g_solid": 50.6
+ },
+ {
+  "name": "G_Ticket_Girls_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 972.3,
+  "vol_cm3": {
+   "body": 65.26,
+   "white": 0.54,
+   "lid": 9.59
+  },
+  "mass_g_solid": 95.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   3.6,
+   6.2
+  ]
+ },
+ {
+  "name": "G_Ticket_Hall_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1036.5,
+  "vol_cm3": {
+   "body": 39.23,
+   "white": 0.62
+  },
+  "mass_g_solid": 50.6,
+  "slice_front": {
+   "grams": 37.24,
+   "time": "3h 49m 7s"
+  }
+ },
+ {
+  "name": "G_Ticket_Hall_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1115.5,
+  "vol_cm3": {
+   "body": 65.17,
+   "white": 0.62,
+   "lid": 9.59
+  },
+  "mass_g_solid": 95.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   3.6,
+   6.2
+  ],
+  "slice_front": {
+   "grams": 56.02,
+   "time": "4h 56m 11s"
+  },
+  "slice_lid": {
+   "grams": 9.38,
+   "time": "57m 4s"
+  }
+ },
+ {
+  "name": "G_Ticket_Nurse_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1263.7,
+  "vol_cm3": {
+   "body": 39.09,
+   "white": 0.76
+  },
+  "mass_g_solid": 50.6
+ },
+ {
+  "name": "G_Ticket_Nurse_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   82.0,
+   126.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1342.7,
+  "vol_cm3": {
+   "body": 65.03,
+   "white": 0.76,
+   "lid": 9.59
+  },
+  "mass_g_solid": 95.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   3.6,
+   6.2
+  ]
+ },
+ {
+  "name": "H_Cell_Boys_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 800.5,
+  "vol_cm3": {
+   "body": 31.86,
+   "white": 0.48
+  },
+  "mass_g_solid": 41.1
+ },
+ {
+  "name": "H_Cell_Boys_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   14.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 800.5,
+  "vol_cm3": {
+   "body": 54.29,
+   "white": 0.48,
+   "lid": 10.51
+  },
+  "mass_g_solid": 82.9,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 71.2,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -2.0,
+   6.3
+  ]
+ },
+ {
+  "name": "H_Cell_Girls_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 813.0,
+  "vol_cm3": {
+   "body": 31.85,
+   "white": 0.49
+  },
+  "mass_g_solid": 41.1
+ },
+ {
+  "name": "H_Cell_Girls_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   14.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 813.0,
+  "vol_cm3": {
+   "body": 54.28,
+   "white": 0.49,
+   "lid": 10.51
+  },
+  "mass_g_solid": 82.9,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 71.2,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -2.0,
+   6.3
+  ]
+ },
+ {
+  "name": "H_Cell_Hall_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1004.9,
+  "vol_cm3": {
+   "body": 31.74,
+   "white": 0.6
+  },
+  "mass_g_solid": 41.1,
+  "slice_front": {
+   "grams": 30.4,
+   "time": "3h 5m 47s"
+  }
+ },
+ {
+  "name": "H_Cell_Hall_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   14.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1004.9,
+  "vol_cm3": {
+   "body": 54.17,
+   "white": 0.6,
+   "lid": 10.51
+  },
+  "mass_g_solid": 82.9,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 71.2,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -2.0,
+   6.3
+  ],
+  "slice_front": {
+   "grams": 44.97,
+   "time": "4h 4m 31s"
+  },
+  "slice_lid": {
+   "grams": 10.74,
+   "time": "1h 9m 47s"
+  }
+ },
+ {
+  "name": "H_Cell_Nurse_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1238.0,
+  "vol_cm3": {
+   "body": 31.6,
+   "white": 0.74
+  },
+  "mass_g_solid": 41.1
+ },
+ {
+  "name": "H_Cell_Nurse_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   110.04,
+   98.0,
+   14.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1238.0,
+  "vol_cm3": {
+   "body": 54.03,
+   "white": 0.74,
+   "lid": 10.51
+  },
+  "mass_g_solid": 82.9,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 71.2,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -2.0,
+   6.3
+  ]
+ },
+ {
+  "name": "I_Grip_Boys_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   6.5
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1218.9,
+  "vol_cm3": {
+   "body": 45.25,
+   "white": 0.73
+  },
+  "mass_g_solid": 58.4
+ },
+ {
+  "name": "I_Grip_Boys_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1218.9,
+  "vol_cm3": {
+   "body": 67.99,
+   "white": 0.73,
+   "lid": 8.5
+  },
+  "mass_g_solid": 98.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -8.1,
+   5.8
+  ]
+ },
+ {
+  "name": "I_Grip_Girls_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   6.5
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1236.9,
+  "vol_cm3": {
+   "body": 45.24,
+   "white": 0.74
+  },
+  "mass_g_solid": 58.4
+ },
+ {
+  "name": "I_Grip_Girls_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1236.9,
+  "vol_cm3": {
+   "body": 67.98,
+   "white": 0.74,
+   "lid": 8.5
+  },
+  "mass_g_solid": 98.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -8.1,
+   5.8
+  ]
+ },
+ {
+  "name": "I_Grip_Hall_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   6.5
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1493.6,
+  "vol_cm3": {
+   "body": 45.09,
+   "white": 0.9
+  },
+  "mass_g_solid": 58.4,
+  "slice_front": {
+   "grams": 43.73,
+   "time": "4h 13m 54s"
+  }
+ },
+ {
+  "name": "I_Grip_Hall_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1493.6,
+  "vol_cm3": {
+   "body": 67.82,
+   "white": 0.9,
+   "lid": 8.5
+  },
+  "mass_g_solid": 98.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -8.1,
+   5.8
+  ],
+  "slice_front": {
+   "grams": 61.01,
+   "time": "5h 13m 49s"
+  },
+  "slice_lid": {
+   "grams": 8.58,
+   "time": "51m 57s"
+  }
+ },
+ {
+  "name": "I_Grip_Nurse_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   6.5
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1814.5,
+  "vol_cm3": {
+   "body": 44.89,
+   "white": 1.09
+  },
+  "mass_g_solid": 58.4
+ },
+ {
+  "name": "I_Grip_Nurse_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   90.0,
+   140.0,
+   16.6
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1814.5,
+  "vol_cm3": {
+   "body": 67.63,
+   "white": 1.09,
+   "lid": 8.5
+  },
+  "mass_g_solid": 98.1,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.6,
+  "com": [
+   -0.0,
+   -8.1,
+   5.8
+  ]
+ },
+ {
+  "name": "J_Pebble_Boys_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1029.2,
+  "vol_cm3": {
+   "body": 34.97,
+   "white": 0.62
+  },
+  "mass_g_solid": 45.2
+ },
+ {
+  "name": "J_Pebble_Boys_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   14.2
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 2.8,
+  "body_ceiling_mm2": 1029.2,
+  "vol_cm3": {
+   "body": 105.58,
+   "white": 0.62,
+   "lid": 29.82
+  },
+  "mass_g_solid": 172.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 1.9,
+  "lid_ceiling_mm2": 738.8,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.2,
+  "com": [
+   0.0,
+   -0.9,
+   8.0
+  ]
+ },
+ {
+  "name": "J_Pebble_Girls_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1042.6,
+  "vol_cm3": {
+   "body": 34.96,
+   "white": 0.63
+  },
+  "mass_g_solid": 45.2
+ },
+ {
+  "name": "J_Pebble_Girls_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   14.2
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 2.8,
+  "body_ceiling_mm2": 1042.6,
+  "vol_cm3": {
+   "body": 105.58,
+   "white": 0.63,
+   "lid": 29.82
+  },
+  "mass_g_solid": 172.8,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 1.9,
+  "lid_ceiling_mm2": 738.8,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.2,
+  "com": [
+   0.0,
+   -0.9,
+   8.0
+  ]
+ },
+ {
+  "name": "J_Pebble_Hall_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1166.5,
+  "vol_cm3": {
+   "body": 34.89,
+   "white": 0.7
+  },
+  "mass_g_solid": 45.2,
+  "slice_front": {
+   "grams": 33.42,
+   "time": "3h 24m 0s"
+  }
+ },
+ {
+  "name": "J_Pebble_Hall_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   14.2
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 2.8,
+  "body_ceiling_mm2": 1166.5,
+  "vol_cm3": {
+   "body": 105.5,
+   "white": 0.7,
+   "lid": 29.82
+  },
+  "mass_g_solid": 172.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 1.9,
+  "lid_ceiling_mm2": 738.8,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.2,
+  "com": [
+   0.0,
+   -0.9,
+   8.0
+  ],
+  "slice_front": {
+   "grams": 69.76,
+   "time": "5h 50m 29s"
+  },
+  "slice_lid": {
+   "grams": 30.3,
+   "time": "3h 8m 4s"
+  }
+ },
+ {
+  "name": "J_Pebble_Nurse_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   4.0
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1440.0,
+  "vol_cm3": {
+   "body": 34.72,
+   "white": 0.86
+  },
+  "mass_g_solid": 45.2
+ },
+ {
+  "name": "J_Pebble_Nurse_Tracker",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   80.0,
+   120.0,
+   14.2
+  ],
+  "white_depth": 0.6,
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 2.8,
+  "body_ceiling_mm2": 1440.0,
+  "vol_cm3": {
+   "body": 105.34,
+   "white": 0.86,
+   "lid": 29.82
+  },
+  "mass_g_solid": 172.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 1.9,
+  "lid_ceiling_mm2": 738.8,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 16.2,
+  "com": [
+   0.0,
+   -0.9,
+   8.0
+  ]
+ }
+]
