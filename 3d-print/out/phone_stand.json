@@ -1,0 +1,33 @@
+{
+ "file": "phone_stand.stl",
+ "tris": 2652,
+ "watertight": true,
+ "winding_ok": true,
+ "volume_ok": true,
+ "bodies": 1,
+ "size_mm": [
+  100.0,
+  98.0,
+  70.0
+ ],
+ "fits_bed": true,
+ "volume_cm3": 93.73,
+ "wall_min_mm": 4.5,
+ "wall_med_mm": 5.0,
+ "overhang_area_frac": 0.0039,
+ "slice": {
+  "ok": true,
+  "layers": 350,
+  "time": "5h 39m 51s",
+  "filament_g": "75.98",
+  "filament_mm": "25474.62"
+ },
+ "checks": {
+  "manifold": true,
+  "bed": true,
+  "walls": true,
+  "overhang": true,
+  "slice": true
+ },
+ "pass": true
+}

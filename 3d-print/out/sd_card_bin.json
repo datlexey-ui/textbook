@@ -1,0 +1,33 @@
+{
+ "file": "sd_card_bin.stl",
+ "tris": 10636,
+ "watertight": true,
+ "winding_ok": true,
+ "volume_ok": true,
+ "bodies": 1,
+ "size_mm": [
+  83.5,
+  41.5,
+  31.55
+ ],
+ "fits_bed": true,
+ "volume_cm3": 83.53,
+ "wall_min_mm": 1.8,
+ "wall_med_mm": 9.92,
+ "overhang_area_frac": 0.0257,
+ "slice": {
+  "ok": true,
+  "layers": 158,
+  "time": "4h 31m 45s",
+  "filament_g": "49.06",
+  "filament_mm": "16449.31"
+ },
+ "checks": {
+  "manifold": true,
+  "bed": true,
+  "walls": true,
+  "overhang": true,
+  "slice": true
+ },
+ "pass": true
+}
