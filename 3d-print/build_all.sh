@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild every model, validate, render. Usage: ./build_all.sh [printer.ini]
 set -uo pipefail
-cd "$(dirname "$0")"; INI=${1:-tools/printer.ini}; mkdir -p out .cache
+cd "$(dirname "$0")"; INI=${1:-profiles/bambu_x1c_p1s_a1.ini}; mkdir -p out .cache
 GF=.cache/gridfinity; V0=.cache/voron0
 [ -d $GF ] || { git clone -q https://github.com/kennetek/gridfinity-rebuilt-openscad.git $GF && git -C $GF checkout -q 910e22d8607fd7f5f51ad5e5cbc5287a76810bfd; }
 [ -f $V0/knob.stl ] || { mkdir -p $V0 && curl -sfL -o $V0/knob.stl https://raw.githubusercontent.com/VoronDesign/Voron-0/a0d5d1bc91d1b3bc0af6109384d8704f2bf97d10/STLs/Display/Display_Knob_x1.stl; }

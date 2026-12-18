@@ -35,7 +35,7 @@ def slice_(path, cfg):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("stl"); p.add_argument("--bed", default="220,220,250")
+    p.add_argument("stl"); p.add_argument("--bed", default="256,256,256")
     p.add_argument("--min-wall", type=float, default=0.8)
     p.add_argument("--max-overhang", type=float, default=0.05, help="area fraction >45deg allowed")
     p.add_argument("--slice", metavar="INI"); p.add_argument("--json")
