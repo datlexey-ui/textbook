@@ -11,6 +11,7 @@ Five original pass families, each in four roles (Hall, Boys', Girls', Nurse) and
 | H | Cell | 110 x 98 x 16.6 | Sloped hex cap, 3 screws + 3 locating pegs | 3 | 30 | 56 |
 | I | Grip | 90 x 140 x 16.6 | Dovetail lid slides in, captured on 3 sides, screw stops sliding | 1 | 44 | 70 |
 | J | Pebble | 80 x 120 x 16.2 | Full clamshell, ridge-and-groove seam | 4 | 33 | 100 |
+| K | Key | 84 x 124 x 16.6 | Classic bordered front. Screw-free twist lid, printed spring arm clicks into a notch, opens only with the printed teacher key | 0 | 38 | 65 |
 
 ¹ PrusaSlicer estimate, PETG 1.27 g/cm3, 0.4 nozzle, 0.20 layers, 5 walls, 5 top/bottom, 30 % gyroid. Excludes AirTag (11 g), screws, inserts and purge. Re-slice in Bambu Studio for a quote.
 
@@ -28,6 +29,12 @@ Score 1 to 5. Weights: retention 30, impact 20, printability 15, readability 15,
 
 Pick: **Grip** for both tracker and plain (handle, largest text, one screw). Runner-up for plain: Ticket.
 
+## K Key lock (added after the ranking)
+- Bayonet lugs carry the load. An in-plane spring arm in the lid (23 mm long, 2 mm thick, about 0.6 % strain, about 1.4 N) carries a barb that drops into a housing notch at the locked pose.
+- The key has three drive pins and one release pin set 1.1 mm inboard of its hole, so pressing the key on pulls the arm in 1 mm and frees the barb.
+- CAD checks: locked lid blocked at +2 deg and at +0.5 mm lift; with the arm flexed 1 mm the lid turns 0 to 60 deg and lifts clear; key clears the flexed lid and housing.
+- Lid and key print flat, no supports. Fit of the arm, barb and key pins is unproven until printed.
+
 ## Fit numbers
 - AirTag nominal dia 31.9 x 8.0. Seat dia 32.6 x 8.6: 0.35 radial and 0.6 axial gap, so it drops in without force. Change `SEAT_D`, `SEAT_H` in `passlib.py` after the coupon.
 - M3 brass heat-set inserts OD 5 x 4 long, pilot dia 4.4 x 5.6 (provisional, coupon has 4.2 / 4.4 / 4.6). M3x8 90 deg countersunk screws, 4 mm thread engagement, tip stops 1.6 mm above the pilot floor (1.2 on Pebble).
@@ -41,9 +48,10 @@ python3 build.py --out out                 # 40 configs: STEP, STL, multipart 3M
 python3 build.py --out out --csv example_batch.csv
 python3 coupon.py out                      # 00_Fit: Grip housing + lid, tag dummy, insert coupon
 python3 verify.py out --slice              # reopen files, mesh checks, interference, overhangs, slice
+python3 tools/airtag.py out/_tag && python3 tools/guide.py out   # guide-style pages with AirTag
 python3 tools/board.py out                 # renders (needs node, playwright, three in /tmp/three)
 ```
-`verify.py` result on this revision: 0 of 40 failed (watertight, front on Z=0, inlay 0 to 0.6, no body/white overlap, no lid/body/tag/screw interference, no overhang beyond 45 deg, screws do not bottom out). Mechanism checks run in CAD: Arch lid rotates 0 to 60 deg and lifts only at the entry pose; Ticket door hinges in at 4 to 16 deg; Grip lid slides 60 mm clear and is blocked in +Z and past the stop; Cell and Pebble lids lift straight and are located sideways.
+`verify.py` result on this revision: 0 of 48 failed (watertight, front on Z=0, inlay 0 to 0.6, no body/white overlap, no lid/body/tag/screw interference, no overhang beyond 45 deg, screws do not bottom out). Mechanism checks run in CAD: Arch lid rotates 0 to 60 deg and lifts only at the entry pose; Ticket door hinges in at 4 to 16 deg; Grip lid slides 60 mm clear and is blocked in +Z and past the stop; Cell and Pebble lids lift straight and are located sideways.
 
 ## Print shop notes (Bambu Lab, AMS)
 - Dry PETG, 0.4 nozzle, 0.20 layers, 5 walls, 5 top/bottom, 30 % gyroid. Body colour + white only.

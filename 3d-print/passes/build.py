@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from passlib import ROLES, export_config, safe
 
 FAMS = {m.LETTER: m for m in (importlib.import_module(n) for n in
-        ("fam_arch", "fam_ticket", "fam_cell", "fam_grip", "fam_pebble"))}
+        ("fam_arch", "fam_ticket", "fam_cell", "fam_grip", "fam_pebble", "fam_key"))}
 BYNAME = {m.NAME.lower(): m for m in FAMS.values()}
 
 

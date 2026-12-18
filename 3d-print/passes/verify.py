@@ -40,11 +40,13 @@ def check(jpath):
     if ov > 0.5: R["fails"].append("body/white overlap")
     s, f = overhang(b, False); R["body_overhang_mm2"] = round(s, 1); R["body_ceiling_mm2"] = round(f, 1)
     if s > 5.0: R["fails"].append(f"body steep overhang {s:.1f} mm2")
-    R["vol_cm3"] = {k: round(float(t.volume) / 1000, 2) for k, t in P.items() if k in ("body", "white", "lid")}
+    R["vol_cm3"] = {k: round(float(t.volume) / 1000, 2) for k, t in P.items() if k in ("body", "white", "lid", "key")}
     R["mass_g_solid"] = round(sum(R["vol_cm3"].values()) * 1.27, 1)
     if meta["variant"] == "tracker":
-        lid, tag, scr = P["lid"], P["tag_dummy"], P["screws"]
-        for a, bb, nm in ((b, lid, "body-lid"), (b, tag, "body-tag"), (lid, tag, "lid-tag"), (b, scr, "body-screws"), (lid, scr, "lid-screws")):
+        lid, tag, scr = P["lid"], P["tag_dummy"], P.get("screws")
+        pairs = [(b, lid, "body-lid"), (b, tag, "body-tag"), (lid, tag, "lid-tag")] + ([(b, scr, "body-screws"), (lid, scr, "lid-screws")] if scr is not None else [])
+        if "key" in P: pairs.append((b, P["key"], "body-key"))
+        for a, bb, nm in pairs:
             v = ivol(a, bb); R[nm] = round(v, 3)
             if v > 0.05: R["fails"].append(f"{nm} interference {v:.2f}")
         flipped = meta.get("lid_print", "").startswith("outside")
