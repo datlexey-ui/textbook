@@ -29,6 +29,19 @@ Score 1 to 5. Weights: retention 30, impact 20, printability 15, readability 15,
 
 Pick: **Grip** for both tracker and plain (handle, largest text, one screw). Runner-up for plain: Ticket.
 
+## T Tab (built from Alex's design board picture)
+Tab-top pass, 70 x 108, thick white border, name pill, icons with detail. Nurse is red here. Variants: `plain` (4 mm, flush inlay, face down), `relief` (4 mm + 0.8 raised art, prints face up, one colour or one filament swap at 4.0 mm), `window` and `closed` (12.6 mm, AirTag in a recessed 4-screw cover; window dia 24 shows the tag, closed is engraved). Seat dia 32.6, 8.6 axial room (floor Z2.4, cover counterbore to Z11.0). Pilots 6.2 deep. Cover prints outside face down. Sliced estimate: plain 28 g, tracker body 49 g + cover 5 to 6 g.
+
+## Thingiverse survey (2026-12-18, pages read, no files downloaded or reused)
+| Thing | Closure | Takeaway |
+|---|---|---|
+| 4852416 Hard Case (CC BY) | 4 x M3x8 threaded into plastic | Same screw count and length as T; we use brass inserts instead of plastic threads |
+| 5995464 Twist and Lock Keyring (CC BY) | Twist, locks with a small block and hole, release by pulling apart | Same idea as the K Key detent; K adds a key so it cannot be released by hand |
+| 6887670 Screw top lid (CC0) | Printed thread, wants 0.1 mm layers | Threads need fine layers; avoided |
+| 4837318 Print in place (CC BY) | Hinge, needs 0.1 mm layers and supports | Too delicate for a school pass |
+| 4897997 Badge Holders (CC BY) | Snug press fit, needs supports | Press fit loosens; avoided |
+| 4865092 Badge Holder (CC BY-NC) | Clip-on like a can badge | Non-commercial licence; idea only |
+
 ## K Key lock (added after the ranking)
 - Bayonet lugs carry the load. An in-plane spring arm in the lid (23 mm long, 2 mm thick, about 0.6 % strain, about 1.4 N) carries a barb that drops into a housing notch at the locked pose.
 - The key has three drive pins and one release pin set 1.1 mm inboard of its hole, so pressing the key on pulls the arm in 1 mm and frees the barb.
@@ -51,7 +64,7 @@ python3 verify.py out --slice              # reopen files, mesh checks, interfer
 python3 tools/airtag.py out/_tag && python3 tools/guide.py out   # guide-style pages with AirTag
 python3 tools/board.py out                 # renders (needs node, playwright, three in /tmp/three)
 ```
-`verify.py` result on this revision: 0 of 48 failed (watertight, front on Z=0, inlay 0 to 0.6, no body/white overlap, no lid/body/tag/screw interference, no overhang beyond 45 deg, screws do not bottom out). Mechanism checks run in CAD: Arch lid rotates 0 to 60 deg and lifts only at the entry pose; Ticket door hinges in at 4 to 16 deg; Grip lid slides 60 mm clear and is blocked in +Z and past the stop; Cell and Pebble lids lift straight and are located sideways.
+`verify.py` result on this revision: 0 of 66 failed (watertight, front on Z=0, inlay 0 to 0.6, no body/white overlap, no lid/body/tag/screw interference, no overhang beyond 45 deg, screws do not bottom out). Mechanism checks run in CAD: Arch lid rotates 0 to 60 deg and lifts only at the entry pose; Ticket door hinges in at 4 to 16 deg; Grip lid slides 60 mm clear and is blocked in +Z and past the stop; Cell and Pebble lids lift straight and are located sideways.
 
 ## Print shop notes (Bambu Lab, AMS)
 - Dry PETG, 0.4 nozzle, 0.20 layers, 5 walls, 5 top/bottom, 30 % gyroid. Body colour + white only.

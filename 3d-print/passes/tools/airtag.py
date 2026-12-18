@@ -12,3 +12,6 @@ white = fillet(white.edges().group_by(Axis.Z)[0], 1.0)
 export_stl(white, f"{out}/airtag_white.stl", tolerance=0.01, angular_tolerance=0.1)
 export_stl(steel, f"{out}/airtag_steel.stl", tolerance=0.01, angular_tolerance=0.1)
 print(white.bounding_box(), steel.bounding_box())
+m = lambda s: mirror(s, Plane.XY.offset(8.0))   # flipped: steel side toward the cover
+export_stl(m(white), f"{out}/airtag_white_flip.stl", tolerance=0.01, angular_tolerance=0.1)
+export_stl(m(steel), f"{out}/airtag_steel_flip.stl", tolerance=0.01, angular_tolerance=0.1)

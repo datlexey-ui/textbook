@@ -14,7 +14,7 @@ tmp = tempfile.mkdtemp()
 def man(L, N, role, var):
     d = os.path.join(OUT, f"{L}_{N}"); return d, json.load(open(os.path.join(d, f"{L}_{N}_{role}_{var}.json")))
 
-def parts(L, N, role, var, ex=None, tag=False, skip=(), only=None):
+def parts(L, N, role, var, ex=None, tag=False, skip=(), only=None, flip=False):
     d, M = man(L, N, role, var); ex = ex or {}; ps = []
     for p in M["parts"]:
         if p["label"] == "tag_dummy" or p["label"] in skip or (only and p["label"] not in only): continue
@@ -24,9 +24,9 @@ def parts(L, N, role, var, ex=None, tag=False, skip=(), only=None):
         if p["label"] in ex: e["offset"] = [0, 0, ex[p["label"]]]
         ps.append(e)
     if tag:
-        x, y = M["meta"]["pocket"]; z = ex.get("tag", 0)
-        ps.append(dict(stl=os.path.join(OUT, "_tag/airtag_white.stl"), color="#FAFAF8", rough=0.35, offset=[x, y, z]))
-        ps.append(dict(stl=os.path.join(OUT, "_tag/airtag_steel.stl"), color="#D5D8DC", metal=True, offset=[x, y, z]))
+        x, y = M["meta"]["pocket"]; z = ex.get("tag", 0) + (-1.6 if flip else 0); sfx = "_flip" if flip else ""
+        ps.append(dict(stl=os.path.join(OUT, f"_tag/airtag_white{sfx}.stl"), color="#FAFAF8", rough=0.35, offset=[x, y, z]))
+        ps.append(dict(stl=os.path.join(OUT, f"_tag/airtag_steel{sfx}.stl"), color="#D5D8DC", metal=True, rough=0.2, offset=[x, y, z]))
     return ps, M
 
 def render(ps, views, w, h, rot=None, ground=False):
@@ -39,7 +39,7 @@ def exploded(L, N, role, o, w=1100, h=1000, span=95, eye=(0.62, 0.78, 1.0)):
     ps, M = parts(L, N, role, "Tracker", ex=dict(lid=78, screws=104, tag=22) if L == 'J' else dict(lid=42, screws=70, tag=20), tag=True)
     render(ps, [dict(out=o, eye=list(eye), span=span)], w, h, rot=LAY, ground=True); return M
 
-def page(title, sub, n, total=4):
+def page(title, sub, n, total=5):
     P = Image.new("RGB", (2480, 3508), "white"); D = ImageDraw.Draw(P)
     D.text((150, 110), "MR. ALEX   /   SCIENCE", font=F(34), fill=GRN); D.text((1240, 110), "DOHA   \u2022   PROTOTYPE 02", font=F(34), fill=GRN, anchor="ma")
     D.text((2330, 110), f"0{n}   /   0{total}", font=F(34), fill=GRN, anchor="ra"); D.line((150, 180, 2330, 180), fill="#D9DEE4", width=3)
@@ -138,6 +138,44 @@ y = 2850
 for k, (h, b) in enumerate(steps, 1):
     D.text((150, y), str(k), font=F(42), fill=GRN); D.text((240, y), h, font=F(42), fill=INK); D.text((240, y + 58), b, font=F(31, "Regular"), fill=MUT); y += 140
 D.text((150, 3275), "Predicted from CAD, not yet printed. A determined adult with a pin could still release it; no childproof or tamper claim.", font=F(30, "Regular"), fill=AMB)
+pages.append(P)
+
+# ---------- page 5: T Tab, matching the design board picture
+P, D = page("T  Tab: built from your design board", ["Tab-top pass with a thick white border, name pill and the icons from your picture. Nurse is now red.",
+            "The AirTag sits in a 4-screw cover: with a window so you can see it, or fully closed."], 5)
+D.rectangle((150, 560, 2330, 1250), fill=PANEL)
+cells = [("Hall", "Plain"), ("Boys", "Plain"), ("Girls", "Plain"), ("Nurse", "Plain"), ("Hall", "Window"), ("Hall", "Closed")]
+for j, (r, v) in enumerate(cells):
+    o = f"{tmp}/T_{r}_{v}.png"
+    if v == "Plain": ps, _ = parts("T", "Tab", r, v); render(ps, [dict(out=o, eye=[0, 0, -1], span=66)], 500, 660)
+    else: ps, _ = parts("T", "Tab", r, v, tag=(v == "Window"), flip=True); render(ps, [dict(out=o, eye=[-0.2, -0.25, -1], span=68)], 500, 660, rot=[0, math.pi, 0])
+    P.paste(Image.open(o).resize((360, 475), Image.LANCZOS), (160 + j * 362, 600))
+    lab = {"Boys": "BOYS\u2019", "Girls": "GIRLS\u2019"}.get(r, r.upper()) if v == "Plain" else {"Window": "BACK, WINDOW", "Closed": "BACK, CLOSED"}[v]
+    D.text((160 + j * 362 + 180, 1200), lab, font=F(26), fill=GRN, anchor="mm")
+o = f"{tmp}/T_ex.png"; ps, M = parts("T", "Tab", "Hall", "Window", ex=dict(lid=44, screws=70, tag=22), tag=True, flip=True)
+render(ps, [dict(out=o, eye=[0.62, 0.78, 1.0], span=84)], 1300, 1300, rot=LAY, ground=True); P.paste(Image.open(o), (150, 1310))
+o = f"{tmp}/T_relief.png"; ps, _ = parts("T", "Tab", "Nurse", "Relief")
+render(ps, [dict(out=o, eye=[-0.45, 0.9, -0.9], span=62)], 800, 620, rot=[math.pi / 2, 0, 0], ground=True)
+P.paste(Image.open(o), (1500, 1310)); D.text((1500, 1945), "Raised version: 0.8 mm letters, prints face up", font=F(26, "Medium"), fill=MUT)
+items = [("A", "Window cover", ["AirTag visible through a \u00d824 window,", "held by a 4.3 mm lip and 4 screws."]),
+         ("B", "Closed cover", ["Fully enclosed, engraved", "ITEM / TRACKER / FITTED."]),
+         ("C", "Plain, flush white", ["4 mm, no AirTag, two colours on", "a Bambu AMS, printed face down."]),
+         ("D", "Plain, raised", ["One colour, or one filament swap", "to white at 4.0 mm. No AMS needed."])]
+y = 2010
+for n, t, ls in items:
+    D.text((1500, y), n, font=F(40), fill=GRN); D.text((1570, y), t, font=F(40), fill=GRN); y += 58
+    for l in ls: D.text((1500, y), l, font=F(30, "Regular"), fill=MUT); y += 40
+    y += 22
+D.text((150, 2680), "Fit, checked in CAD", font=F(60), fill=INK)
+rows = ["Size 70 \u00d7 108 \u00d7 12.6 mm (plain 4 mm). Larger than the 58 \u00d7 90 in the picture so the words read across a hallway and the screws fit.",
+        "AirTag \u00d831.9 \u00d7 8.0. Seat \u00d832.6 with 8.6 of height: 0.35 mm around and 0.6 mm above, so it is never squeezed.",
+        "Four M3 \u00d7 8 countersunk screws into brass heat-set inserts, 4 mm of thread, tips stop 1.2 mm short of the pilot floor.",
+        "Cover sits 0.3 mm clear in a recess, below a protective rim. No supports. Front skin under the AirTag is 2.4 mm.",
+        "Smallest printed stroke 0.84 mm (two passes of a 0.4 nozzle). All 16 files in this family pass the mesh and interference checks."]
+y = 2780
+for t in rows:
+    D.text((150, y), "\u2022", font=F(34), fill=GRN); D.text((200, y), t, font=F(31, "Regular"), fill=MUT); y += 84
+D.text((150, 3250), "The window shows the tag, so anyone can see it is fitted. Use it only on passes approved for asset recovery.", font=F(30, "Regular"), fill=AMB)
 pages.append(P)
 for i, p in enumerate(pages, 1): p.save(os.path.join(R, f"guide_p{i}.png"))
 pages[0].save(os.path.join(R, "PassLab2_Guide.pdf"), save_all=True, append_images=pages[1:], resolution=300)

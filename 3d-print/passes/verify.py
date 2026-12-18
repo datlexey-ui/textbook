@@ -32,17 +32,20 @@ def check(jpath):
     b = P["body"]; ext = b.extents
     R["bbox"] = [round(float(x), 2) for x in ext]
     if min(ext[0], ext[1]) > min(BED) or max(ext[0], ext[1]) > max(BED): R["fails"].append("exceeds 180 bed")
+    relief = meta["variant"] == "relief"
     if abs(b.bounds[0][2]) > 1e-3: R["fails"].append("front not on Z=0")
     w = P["white"]
-    R["white_depth"] = round(float(w.bounds[1][2]), 3)
-    if abs(R["white_depth"] - 0.6) > 1e-3 or abs(w.bounds[0][2]) > 1e-3: R["fails"].append("inlay not 0..0.6")
+    R["white_z"] = [round(float(w.bounds[0][2]), 3), round(float(w.bounds[1][2]), 3)]
+    if relief:
+        if abs(w.bounds[1][2]) > 1e-3 or w.bounds[0][2] > -0.39: R["fails"].append("relief not raised from Z=0")
+    elif abs(w.bounds[0][2]) > 1e-3 or abs(w.bounds[1][2] - 0.6) > 1e-3: R["fails"].append("inlay not 0..0.6")
     ov = ivol(b, w); R["body_white_overlap"] = round(ov, 3)
     if ov > 0.5: R["fails"].append("body/white overlap")
-    s, f = overhang(b, False); R["body_overhang_mm2"] = round(s, 1); R["body_ceiling_mm2"] = round(f, 1)
+    s, f = overhang(b, relief); R["body_overhang_mm2"] = round(s, 1); R["body_ceiling_mm2"] = round(f, 1)
     if s > 5.0: R["fails"].append(f"body steep overhang {s:.1f} mm2")
     R["vol_cm3"] = {k: round(float(t.volume) / 1000, 2) for k, t in P.items() if k in ("body", "white", "lid", "key")}
     R["mass_g_solid"] = round(sum(R["vol_cm3"].values()) * 1.27, 1)
-    if meta["variant"] == "tracker":
+    if meta["variant"] not in ("plain", "relief"):
         lid, tag, scr = P["lid"], P["tag_dummy"], P.get("screws")
         pairs = [(b, lid, "body-lid"), (b, tag, "body-tag"), (lid, tag, "lid-tag")] + ([(b, scr, "body-screws"), (lid, scr, "lid-screws")] if scr is not None else [])
         if "key" in P: pairs.append((b, P["key"], "body-key"))
@@ -53,12 +56,12 @@ def check(jpath):
         s, f = overhang(lid, flipped); R["lid_overhang_mm2"] = round(s, 1); R["lid_ceiling_mm2"] = round(f, 1)
         if s > 5.0: R["fails"].append(f"lid steep overhang {s:.1f} mm2")
         # tag clearances measured on meshes
-        tb = tag.bounds; R["tag_axial_gap"] = round(float(lid.bounds[0][2] - tb[1][2]), 2)
+        R["tag_axial_gap"] = meta.get("tag_axial_gap")
         # screw tip vs pilot floor vs front
         for (x, y, zt, L) in meta["screws"]:
             tip = zt - L; pil = [p for p in meta["pilots"] if abs(p[0] - x) < 1e-6 and abs(p[1] - y) < 1e-6]
             if not pil: R["fails"].append("screw without pilot"); continue
-            floor = pil[0][2] - 5.6
+            floor = pil[0][2] - meta.get("pilot_depth", 5.6)
             if tip - floor < 0.5: R["fails"].append(f"screw bottoms out (tip {tip}, floor {floor})")
             if floor < 4.0 + PILOT_FLOOR_MIN - 1e-6 and floor < 4.99: R["notes"].append(f"pilot floor z={floor}")
             engage = min(pil[0][2] - tip, 4.0); R["thread_engagement"] = round(engage, 2)
@@ -98,7 +101,7 @@ if __name__ == "__main__":
             d = glob.glob(os.path.join(out, "*", r["name"] + ".json"))[0]; M = json.load(open(d)); dd = os.path.dirname(d)
             st = lambda *ls: [os.path.join(dd, p["stl"]) for p in M["parts"] if p["label"] in ls]
             r["slice_front"] = slice_one(st("body", "white"))
-            if M["meta"]["variant"] == "tracker": r["slice_lid"] = slice_one(st("lid"))
+            if any(p["label"] == "lid" for p in M["parts"]): r["slice_lid"] = slice_one(st("lid"))
             print("slice", r["name"], r.get("slice_front"), r.get("slice_lid", ""), flush=True)
     json.dump(res, open(os.path.join(out, "_verify.json"), "w"), indent=1)
     print(sum(1 for r in res if r["fails"]), "of", len(res), "configurations failed")

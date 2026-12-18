@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from passlib import ROLES, export_config, safe
 
 FAMS = {m.LETTER: m for m in (importlib.import_module(n) for n in
-        ("fam_arch", "fam_ticket", "fam_cell", "fam_grip", "fam_pebble", "fam_key"))}
+        ("fam_arch", "fam_ticket", "fam_cell", "fam_grip", "fam_pebble", "fam_key", "fam_tab"))}
 BYNAME = {m.NAME.lower(): m for m in FAMS.values()}
 
 
@@ -20,7 +20,7 @@ def validate_row(r):
     try: fam(r["family"])
     except KeyError: errs.append(f"unknown family {r['family']!r}")
     if r["role"] not in ROLES: errs.append(f"unknown role {r['role']!r}")
-    if r["variant"] not in ("plain", "tracker"): errs.append(f"unknown variant {r['variant']!r}")
+    if r["variant"] not in ("plain", "tracker", "window", "closed", "relief"): errs.append(f"unknown variant {r['variant']!r}")
     for k in ("teacher", "subject"):
         v = r.get(k, "")
         if not v or len(v) > 24: errs.append(f"{k} must be 1-24 characters")
@@ -32,7 +32,7 @@ def validate_row(r):
 def build_one(m, role, variant, teacher, subject, out):
     res = m.build(role, variant, teacher, subject)
     name = f"{m.LETTER}_{m.NAME}_{ROLES[role]['name']}_{variant.capitalize()}"
-    if (teacher, subject) != ("Mr. Alex", "Science"):
+    if (teacher, subject) != ("Mr. Alex", "Science"):  # personalised
         name += "__" + safe(teacher) + "_" + safe(subject)
     meta = dict(res["meta"], family=m.NAME, letter=m.LETTER, role=role, variant=variant,
                 teacher=teacher, subject=subject, size=list(m.SIZE))
@@ -59,7 +59,7 @@ if __name__ == "__main__":
             if a.only and L not in a.only.upper().split(","): continue
             for role in ROLES:
                 if a.roles and role not in a.roles.split(","): continue
-                for v in ("plain", "tracker"):
+                for v in getattr(m, "VARIANTS", ("plain", "tracker")):
                     jobs.append((m, role, v, "Mr. Alex", "Science"))
     for j in jobs:
         t = time.time(); name, meta = build_one(*j, a.out)

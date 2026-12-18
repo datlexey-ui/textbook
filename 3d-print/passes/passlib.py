@@ -114,6 +114,25 @@ def icon(name: str, h: float):
         shaft = Pos(0.08, 0) * Rectangle(0.46, 0.17)
         head = make_face(Polyline((0.27, 0.27), (0.56, 0.0), (0.27, -0.27), close=True))
         sk = (frame - gap) + shaft + head
+    elif name in ("man_bars", "woman_bars"):
+        fig = icon(name.split("_")[0], 1.0)
+        bar = _rr(0.055, 0.86, 0.027)
+        sk = fig + Pos(-0.52, 0) * bar + Pos(0.52, 0) * bar
+    elif name == "plus_frame":
+        sk = (_rr(1.0, 1.0, 0.20) - _rr(0.84, 0.84, 0.13)) + _rr(0.56, 0.19, 0.03) + _rr(0.19, 0.56, 0.03)
+    elif name == "hall_scene":
+        s_ = 0.075                                   # stroke
+        frame = Pos(0, 0.06) * (Rectangle(0.50, 0.88) - Pos(0, -s_ / 2) * Rectangle(0.50 - 2 * s_, 0.88 - s_))
+        leaf = make_face(Polyline((0.06, 0.40), (0.25 - s_, 0.44), (0.25 - s_, -0.38), (0.06, -0.30), close=True))
+        leaf -= Pos(0.105, 0.03) * Circle(0.032)     # knob
+        def locker(sgn):
+            q = make_face(Polyline((sgn * 0.34, 0.34), (sgn * 0.62, 0.42), (sgn * 0.62, -0.50), (sgn * 0.34, -0.33), close=True))
+            for k in (0.43, 0.53):                   # door gaps
+                q -= make_face(Polyline((sgn * (k - 0.022), 0.5), (sgn * (k + 0.022), 0.5), (sgn * (k + 0.022), -0.6), (sgn * (k - 0.022), -0.6), close=True))
+            return q
+        floor = make_face(Polyline((-0.25, -0.40), (0.25, -0.40), (0.40, -0.50), (-0.40, -0.50), close=True))
+        floor -= Pos(0, -0.45) * Rectangle(0.045, 0.2)
+        sk = frame + leaf + locker(1) + locker(-1) + floor
     else:
         raise ValueError(name)
     bb = sk.bounding_box()

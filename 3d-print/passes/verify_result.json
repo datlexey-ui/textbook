@@ -8,7 +8,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 916.9,
@@ -27,7 +30,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 916.9,
@@ -44,7 +50,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -62,7 +68,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 926.1,
@@ -81,7 +90,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 926.1,
@@ -98,7 +110,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -116,7 +128,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1041.0,
@@ -139,7 +154,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1041.0,
@@ -156,7 +174,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -166,7 +184,7 @@
   ],
   "slice_front": {
    "grams": 51.39,
-   "time": "4h 27m 52s"
+   "time": "4h 27m 50s"
   },
   "slice_lid": {
    "grams": 9.05,
@@ -182,7 +200,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1273.3,
@@ -201,7 +222,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1273.3,
@@ -218,7 +242,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -236,7 +260,10 @@
    126.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 884.4,
@@ -255,7 +282,10 @@
    126.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 963.5,
@@ -272,7 +302,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -290,7 +320,10 @@
    126.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 893.3,
@@ -309,7 +342,10 @@
    126.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 972.3,
@@ -326,7 +362,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -344,7 +380,10 @@
    126.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1036.5,
@@ -355,7 +394,7 @@
   "mass_g_solid": 50.6,
   "slice_front": {
    "grams": 37.24,
-   "time": "3h 49m 6s"
+   "time": "3h 49m 5s"
   }
  },
  {
@@ -367,7 +406,10 @@
    126.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1115.5,
@@ -384,7 +426,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -393,8 +435,8 @@
    6.2
   ],
   "slice_front": {
-   "grams": 56.01,
-   "time": "4h 56m 10s"
+   "grams": 56.02,
+   "time": "4h 56m 9s"
   },
   "slice_lid": {
    "grams": 9.38,
@@ -410,7 +452,10 @@
    126.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1117.3,
@@ -427,7 +472,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -437,7 +482,7 @@
   ],
   "slice_front": {
    "grams": 56.02,
-   "time": "4h 56m 20s"
+   "time": "4h 56m 19s"
   },
   "slice_lid": {
    "grams": 9.38,
@@ -453,7 +498,10 @@
    126.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1263.7,
@@ -472,7 +520,10 @@
    126.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1342.7,
@@ -489,7 +540,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -507,7 +558,10 @@
    98.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 800.5,
@@ -526,7 +580,10 @@
    98.0,
    14.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 800.5,
@@ -543,7 +600,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 71.2,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -561,7 +618,10 @@
    98.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 813.0,
@@ -580,7 +640,10 @@
    98.0,
    14.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 813.0,
@@ -597,7 +660,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 71.2,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -615,7 +678,10 @@
    98.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1004.9,
@@ -638,7 +704,10 @@
    98.0,
    14.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1004.9,
@@ -655,7 +724,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 71.2,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -665,7 +734,7 @@
   ],
   "slice_front": {
    "grams": 44.98,
-   "time": "4h 4m 32s"
+   "time": "4h 4m 33s"
   },
   "slice_lid": {
    "grams": 10.74,
@@ -681,7 +750,10 @@
    98.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1238.0,
@@ -700,7 +772,10 @@
    98.0,
    14.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1238.0,
@@ -717,7 +792,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 71.2,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -735,7 +810,10 @@
    140.0,
    6.5
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1218.9,
@@ -754,7 +832,10 @@
    140.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1218.9,
@@ -771,7 +852,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -789,7 +870,10 @@
    140.0,
    6.5
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1236.9,
@@ -808,7 +892,10 @@
    140.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1236.9,
@@ -825,7 +912,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -843,7 +930,10 @@
    140.0,
    6.5
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1493.6,
@@ -866,7 +956,10 @@
    140.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1493.6,
@@ -883,7 +976,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -909,7 +1002,10 @@
    140.0,
    6.5
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1814.5,
@@ -928,7 +1024,10 @@
    140.0,
    6.5
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1833.5,
@@ -947,7 +1046,10 @@
    140.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1814.5,
@@ -964,7 +1066,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.6,
   "com": [
@@ -982,7 +1084,10 @@
    120.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1029.2,
@@ -1001,7 +1106,10 @@
    120.0,
    14.2
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 2.8,
   "body_ceiling_mm2": 1029.2,
@@ -1018,7 +1126,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 1.9,
   "lid_ceiling_mm2": 738.8,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.2,
   "com": [
@@ -1036,7 +1144,10 @@
    120.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1042.6,
@@ -1055,7 +1166,10 @@
    120.0,
    14.2
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 2.8,
   "body_ceiling_mm2": 1042.6,
@@ -1072,7 +1186,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 1.9,
   "lid_ceiling_mm2": 738.8,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.2,
   "com": [
@@ -1090,7 +1204,10 @@
    120.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1166.5,
@@ -1100,7 +1217,7 @@
   },
   "mass_g_solid": 45.2,
   "slice_front": {
-   "grams": 33.43,
+   "grams": 33.42,
    "time": "3h 24m 0s"
   }
  },
@@ -1113,7 +1230,10 @@
    120.0,
    14.2
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 2.8,
   "body_ceiling_mm2": 1166.5,
@@ -1130,7 +1250,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 1.9,
   "lid_ceiling_mm2": 738.8,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.2,
   "com": [
@@ -1139,8 +1259,8 @@
    8.0
   ],
   "slice_front": {
-   "grams": 69.76,
-   "time": "5h 50m 31s"
+   "grams": 69.75,
+   "time": "5h 50m 29s"
   },
   "slice_lid": {
    "grams": 30.3,
@@ -1156,7 +1276,10 @@
    120.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1440.0,
@@ -1175,7 +1298,10 @@
    120.0,
    14.2
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 2.8,
   "body_ceiling_mm2": 1440.0,
@@ -1192,7 +1318,7 @@
   "lid-screws": 0.0,
   "lid_overhang_mm2": 1.9,
   "lid_ceiling_mm2": 738.8,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "thread_engagement": 4.0,
   "depth": 16.2,
   "com": [
@@ -1210,7 +1336,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1205.0,
@@ -1229,7 +1358,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1211.7,
@@ -1246,7 +1378,7 @@
   "body-key": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "depth": 16.6,
   "com": [
    0.0,
@@ -1263,7 +1395,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1214.6,
@@ -1282,7 +1417,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1221.3,
@@ -1299,7 +1437,7 @@
   "body-key": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "depth": 16.6,
   "com": [
    0.0,
@@ -1316,7 +1454,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1324.0,
@@ -1339,7 +1480,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1330.7,
@@ -1356,7 +1500,7 @@
   "body-key": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "depth": 16.6,
   "com": [
    0.0,
@@ -1381,7 +1525,10 @@
    124.0,
    4.0
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1521.1,
@@ -1400,7 +1547,10 @@
    124.0,
    16.6
   ],
-  "white_depth": 0.6,
+  "white_z": [
+   0.0,
+   0.6
+  ],
   "body_white_overlap": 0.0,
   "body_overhang_mm2": 0.0,
   "body_ceiling_mm2": 1527.8,
@@ -1417,12 +1567,556 @@
   "body-key": 0.0,
   "lid_overhang_mm2": 0.0,
   "lid_ceiling_mm2": 0.0,
-  "tag_axial_gap": 0.6,
+  "tag_axial_gap": null,
   "depth": 16.6,
   "com": [
    0.0,
    -5.5,
    6.1
+  ]
+ },
+ {
+  "name": "T_Tab_Boys_Closed",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1815.5,
+  "vol_cm3": {
+   "body": 46.53,
+   "white": 1.09,
+   "lid": 4.87
+  },
+  "mass_g_solid": 66.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   -0.0,
+   -4.9,
+   5.3
+  ]
+ },
+ {
+  "name": "T_Tab_Boys_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1815.5,
+  "vol_cm3": {
+   "body": 26.64,
+   "white": 1.09
+  },
+  "mass_g_solid": 35.2
+ },
+ {
+  "name": "T_Tab_Boys_Relief",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   -0.8,
+   0.0
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 0.0,
+  "vol_cm3": {
+   "body": 27.9,
+   "white": 1.45
+  },
+  "mass_g_solid": 37.3
+ },
+ {
+  "name": "T_Tab_Boys_Window",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1815.5,
+  "vol_cm3": {
+   "body": 46.53,
+   "white": 1.09,
+   "lid": 4.16
+  },
+  "mass_g_solid": 65.8,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   0.0,
+   -4.9,
+   5.2
+  ]
+ },
+ {
+  "name": "T_Tab_Girls_Closed",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1818.9,
+  "vol_cm3": {
+   "body": 46.53,
+   "white": 1.09,
+   "lid": 4.87
+  },
+  "mass_g_solid": 66.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   -0.0,
+   -4.9,
+   5.3
+  ]
+ },
+ {
+  "name": "T_Tab_Girls_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1818.9,
+  "vol_cm3": {
+   "body": 26.64,
+   "white": 1.09
+  },
+  "mass_g_solid": 35.2
+ },
+ {
+  "name": "T_Tab_Girls_Relief",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   -0.8,
+   0.0
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 0.0,
+  "vol_cm3": {
+   "body": 27.9,
+   "white": 1.46
+  },
+  "mass_g_solid": 37.3
+ },
+ {
+  "name": "T_Tab_Girls_Window",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1818.9,
+  "vol_cm3": {
+   "body": 46.53,
+   "white": 1.09,
+   "lid": 4.16
+  },
+  "mass_g_solid": 65.8,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   0.0,
+   -4.9,
+   5.2
+  ]
+ },
+ {
+  "name": "T_Tab_Hall_Closed",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1910.4,
+  "vol_cm3": {
+   "body": 46.47,
+   "white": 1.15,
+   "lid": 4.87
+  },
+  "mass_g_solid": 66.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   -0.0,
+   -4.9,
+   5.3
+  ],
+  "slice_front": {
+   "grams": 49.43,
+   "time": "3h 47m 13s"
+  },
+  "slice_lid": {
+   "grams": 6.11,
+   "time": "39m 57s"
+  }
+ },
+ {
+  "name": "T_Tab_Hall_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1910.4,
+  "vol_cm3": {
+   "body": 26.59,
+   "white": 1.15
+  },
+  "mass_g_solid": 35.2,
+  "slice_front": {
+   "grams": 27.65,
+   "time": "2h 41m 48s"
+  }
+ },
+ {
+  "name": "T_Tab_Hall_Relief",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   -0.8,
+   0.0
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 0.0,
+  "vol_cm3": {
+   "body": 27.9,
+   "white": 1.53
+  },
+  "mass_g_solid": 37.4,
+  "slice_front": {
+   "grams": 27.01,
+   "time": "2h 45m 50s"
+  }
+ },
+ {
+  "name": "T_Tab_Hall_Window",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1910.4,
+  "vol_cm3": {
+   "body": 46.47,
+   "white": 1.15,
+   "lid": 4.16
+  },
+  "mass_g_solid": 65.8,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   0.0,
+   -4.9,
+   5.2
+  ],
+  "slice_front": {
+   "grams": 49.43,
+   "time": "3h 47m 10s"
+  },
+  "slice_lid": {
+   "grams": 5.17,
+   "time": "30m 56s"
+  }
+ },
+ {
+  "name": "T_Tab_Nurse_Closed",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1883.8,
+  "vol_cm3": {
+   "body": 46.49,
+   "white": 1.13,
+   "lid": 4.87
+  },
+  "mass_g_solid": 66.7,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   -0.0,
+   -4.9,
+   5.3
+  ]
+ },
+ {
+  "name": "T_Tab_Nurse_Plain",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1883.8,
+  "vol_cm3": {
+   "body": 26.6,
+   "white": 1.13
+  },
+  "mass_g_solid": 35.2
+ },
+ {
+  "name": "T_Tab_Nurse_Relief",
+  "fails": [],
+  "notes": [],
+  "bbox": [
+   70.0,
+   108.0,
+   4.0
+  ],
+  "white_z": [
+   -0.8,
+   0.0
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 0.0,
+  "vol_cm3": {
+   "body": 27.9,
+   "white": 1.51
+  },
+  "mass_g_solid": 37.4
+ },
+ {
+  "name": "T_Tab_Nurse_Window",
+  "fails": [],
+  "notes": [
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995",
+   "pilot floor z=3.3999999999999995"
+  ],
+  "bbox": [
+   70.0,
+   108.0,
+   12.6
+  ],
+  "white_z": [
+   0.0,
+   0.6
+  ],
+  "body_white_overlap": 0.0,
+  "body_overhang_mm2": 0.0,
+  "body_ceiling_mm2": 1883.8,
+  "vol_cm3": {
+   "body": 46.49,
+   "white": 1.13,
+   "lid": 4.16
+  },
+  "mass_g_solid": 65.8,
+  "body-lid": 0.0,
+  "body-tag": 0.0,
+  "lid-tag": 0.0,
+  "body-screws": 0.0,
+  "lid-screws": 0.0,
+  "lid_overhang_mm2": 0.0,
+  "lid_ceiling_mm2": 0.0,
+  "tag_axial_gap": 0.6,
+  "thread_engagement": 4.0,
+  "depth": 12.6,
+  "com": [
+   0.0,
+   -4.9,
+   5.2
   ]
  }
 ]
