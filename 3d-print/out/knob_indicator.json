@@ -1,0 +1,33 @@
+{
+ "file": "knob_indicator.stl",
+ "tris": 35460,
+ "watertight": true,
+ "winding_ok": true,
+ "volume_ok": true,
+ "bodies": 1,
+ "size_mm": [
+  20.2,
+  20.2,
+  13.4
+ ],
+ "fits_bed": true,
+ "volume_cm3": 2.58,
+ "wall_min_mm": 0.4,
+ "wall_med_mm": 3.45,
+ "overhang_area_frac": 0.0706,
+ "slice": {
+  "ok": true,
+  "layers": 67,
+  "time": "20m 59s",
+  "filament_g": "3.20",
+  "filament_mm": "1071.46"
+ },
+ "checks": {
+  "manifold": true,
+  "bed": true,
+  "walls": true,
+  "overhang": true,
+  "slice": true
+ },
+ "pass": true
+}
